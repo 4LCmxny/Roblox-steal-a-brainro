@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Steal a Brainrot Guide</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+    text-align: center;
+  }
+
+  header {
+    padding: 30px;
+    background: #111;
+    border-bottom: 2px solid #00ff99;
+  }
+
+  h1 {
+    margin: 0;
+    color: #00ff99;
+  }
+
+  .tabs {
+    display: flex;
+    justify-content: center;
+    background: #1a1a1a;
+  }
+
+  .tab {
+    padding: 15px 20px;
+    cursor: pointer;
+  }
+
+  .tab:hover {
+    background: #00ff99;
+    color: black;
+  }
+
+  .active {
+    background: #00ff99;
+    color: black;
+  }
+
+  .section {
+    display: none;
+    padding: 25px;
+  }
+
+  .show {
+    display: block;
+  }
+
+  .card {
+    background: #222;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 700px;
+    border-radius: 12px;
+  }
+
+  ul {
+    text-align: left;
+    line-height: 1.7;
+    color: #ddd;
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🧠 Steal a Brainrot Guide</h1>
+  <p>Improve your gameplay with pro tips & strategies</p>
+</header>
+
+<!-- TABS -->
+<div class="tabs">
+  <div class="tab active" onclick="openTab('tips', this)">Tips</div>
+  <div class="tab" onclick="openTab('pro', this)">Pro Strategies</div>
+</div>
+
+<!-- TIPS -->
+<div id="tips" class="section show">
+  <div class="card">
+    <h2>⚡ Tips to Get Better</h2>
+    <ul>
+      <li>👀 Watch fights before joining — don’t rush in</li>
+      <li>💀 Only steal when players are distracted or weak</li>
+      <li>🎯 Avoid chasing — wait for the perfect moment</li>
+      <li>🧠 Learn escape routes on every map</li>
+      <li>⚡ Stay unpredictable so players can’t track you</li>
+      <li>🔥 Don’t carry valuables too long — deposit quickly</li>
+    </ul>
+  </div>
+</div>
+
+<!-- PRO STRATEGIES -->
+<div id="pro" class="section">
+  <div class="card">
+    <h2>🏆 Pro Strategies</h2>
+    <ul>
+      <li>💀 Third-party fights instead of starting them</li>
+      <li>👀 Follow high-value players silently until they fight</li>
+      <li>🎯 Fake retreats to bait enemies into chasing you</li>
+      <li>⚡ Use zig-zag movement to avoid being hit</li>
+      <li>🧠 Memorize spawn points and camp high-traffic areas</li>
+      <li>🔥 Steal immediately after fights end (best timing window)</li>
+      <li>🚀 Rotate constantly so players lose track of you</li>
+    </ul>
+  </div>
+</div>
+
+<script>
+function openTab(tabId, element) {
+  let sections = document.querySelectorAll(".section");
+  let tabs = document.querySelectorAll(".tab");
+
+  sections.forEach(s => s.classList.remove("show"));
+  tabs.forEach(t => t.classList.remove("active"));
+
+  document.getElementById(tabId).classList.add("show");
+  element.classList.add("active");
+}
+</script>
+
+</body>
+</html>
